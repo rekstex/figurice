@@ -1,0 +1,68 @@
+ENGLISH TEXT BELOW
+
+Рекс ТеХ Лиценца за некомерцијалну употребу (ReX-TeX-NC-SA 1.0)
+
+Верзија 1.0, октобар 2025.
+
+Ова лиценца се односи на 3Д STL датотеке („Лиценцирани радови“) које пружа Рекс ТеХ (rex-tex.com). Кориштењем, преузимањем или модификацијом ових датотека, прихватате сљедеће услове.
+
+Дозволе  
+
+Слободни сте да:  
+- Штампате за личну употребу: Користите Лиценциране радове за стварање физичких објеката за вашу приватну, некомерцијалну употребу (нпр. декорација простора, хобији или поклони појединцима).  
+- Мијењате и прилагођавате: Мијењате, трансформишете или даље развијате Лиценциране радове у сврху приватне употребе, под условом да ваша прилагођавања прате исте услове лиценце.  
+
+Услови  
+
+Ауторство (Attribution) - морате да:  
+  - наведете Рекс ТеХ као оригиналног аутора (нпр. „Оригинални дизајн од Рекс ТеХ – rex-tex.com“).  
+  - укажете ако су промјене направљене (нпр. „Измијењен оригинални дизајн Рекс ТеХ - rex-tex.com“).  
+  - обезбиједите линк ка овој лиценци и оригиналној датотеци (која се налази на rex-tex.com).  
+  - осигурате да не користите обмањујући контекст који имплицира подршку ваших активности од Рекс ТеХ.
+- Исти услови (ShareAlike): 
+  - Ако мијењате или прилагођавате Лиценциране радове, морате да дистрибуирате ваше доприносе под идентичним условима ове лиценце (ReX-TeX-NC-SA 1.0), укључујући захтјеве за признавање ауторства.
+- Не смијете да користите (Non-Commercial) Лиценциране радове (или било каква прилагођавања) у маркетиншке сврхе, укључујући али не и ограничено на: продају штампаних фигурица, кориштење у производима за продају, рекламирање или било какву активност генерисања прихода. Само приватна употреба—без бизниса, препродаје или профита.  
+
+Без додатних ограничења  
+
+Не смијеете примјењивати правне услове или технолошке мјере које ограничавају друге од активности које ова лиценца дозвољава.  
+
+Напомене  
+- Ова лиценца не покрива заштитне знакове (нпр. брендирање „Рекс ТеХ“) или патенте.  
+- Рекс ТеХ не даје никакве гаранције; користите на сопствени ризик.  
+- За питања, контактирајте: info@rex-tex.com.  
+- Пун правни текст инспирисан CC BY-NC-SA 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.sr-latn
+
+ENGLISH TEXT FOLLOWS:
+
+ReX TeX Non-Commercial Remix License (ReX-TeX-NC-SA 1.0)
+
+Version 1.0, October 2025
+
+This license applies to the 3D printable STL files ("Licensed Works") provided by ReX TeX (rex-tex.com). By using, downloading, or modifying these files, you accept the terms below.
+
+Permissions
+  
+You are free to:  
+- Print Privately: Use the Licensed Works to create physical objects for your personal, non-commercial use (e.g., home decoration, hobbies, or gifts to individuals).  
+- Remix and Adapt: Modify, transform, or build upon the Licensed Works for any private purpose, as long as your adaptations follow the same license terms.  
+
+Conditions
+  
+- Attribution - you must:  
+  - Credit ReX TeX as the original author (e.g., "Original design by ReX TeX – rex-tex.com").  
+  - Indicate if changes were made (e.g., "Remixed from original by ReX TeX").  
+  - Provide a link to this license and the original file (if available online).  
+  - Do not use misleading context that implies endorsement by ReX TeX.  
+- ShareAlike: If you remix or adapt the Licensed Works, you must distribute your contributions under the identical terms of this license (ReX-TeX-NC-SA 1.0), including the attribution requirements.  
+- Non-Commercial: You may not use the Licensed Works (or any adaptations) for commercial purposes, including but not limited to: selling printed objects, using in products for sale, advertising, or any revenue-generating activity. Private use only—no business, resale, or profit.  
+
+No Additional Restrictions  
+
+You may not apply legal terms or technological measures that restrict others from doing anything the license permits.  
+
+Notices  
+- This license does not cover trademarks (e.g., "ReX TeX" branding) or patents.  
+- ReX TeX makes no warranties; use at your own risk.  
+- For questions, contact: info@rex-tex.com.  
+- Full legal text inspired by CC BY-NC-SA 4.0: creativecommons.org/licenses/by-nc-sa/4.0/.
